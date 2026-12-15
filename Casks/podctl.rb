@@ -2,7 +2,9 @@
 # build and checksum and writes build/podctl/podctl.rb, which is copied to
 # Casks/podctl.rb in the tap (github.com/podeditor-app/homebrew-tap).
 #
-#   brew install podeditor-app/tap/podctl
+#   brew tap podeditor-app/tap
+#   brew trust podeditor-app/tap   # Homebrew 7 loads no third-party cask until trusted
+#   brew install podctl
 #
 # A cask rather than a formula: it installs the signed, notarized build, never
 # one compiled on the user's Mac. The library beside podctl stays with it in the
@@ -23,7 +25,7 @@ cask "podctl" do
   end
 
   depends_on arch: :arm64
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
 
   binary "podctl/podctl"
 end

@@ -6,9 +6,14 @@ projects from scripts and AI agents such as Claude Code or Codex, with every
 command answering in JSON.
 
 ```sh
-brew install podeditor-app/tap/podctl
+brew tap podeditor-app/tap
+brew trust podeditor-app/tap
+brew install podctl
 podctl --version
 ```
+
+Homebrew 7 and later loads no cask from a third-party tap until you trust the
+tap, which is what the second line does.
 
 It needs an Apple silicon Mac with macOS 15 or later. The build is signed and
 notarized by Apple, so it runs without a security prompt. To install without
