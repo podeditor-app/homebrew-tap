@@ -10,15 +10,14 @@
 # one compiled on the user's Mac. The library beside podctl stays with it in the
 # Caskroom; only the tool is linked onto the PATH.
 cask "podctl" do
-  version "0.7.1,452"
-  sha256 "5a16b92c1bcf56882bb40b734ae6a3a07265b415380f55c67fae62a07793b65f"
+  version "0.7.1,463"
+  sha256 "0c9bfcd1bfd09b34ff6143f5720576e5347d21595d89a1c400f5a93135187d80"
 
   url "https://podeditor.app/downloads/podctl/podctl-#{version.csv.first}-#{version.csv.second}.zip"
   name "podctl"
   desc "Read and edit PodEditor podcast projects from scripts and AI agents"
-  # The site, until Docs/agents.md (the podctl manual) is published; then
-  # https://podeditor.app/docs/agents/.
-  homepage "https://podeditor.app/"
+  # podctl's landing page; the manual's AI agents section links from it.
+  homepage "https://podeditor.app/podctl/"
 
   livecheck do
     skip "Published with each PodEditor release"
